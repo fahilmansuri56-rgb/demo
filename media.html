@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+        }
+        .main{
+            width: 100%;
+            height: fit-content;
+        }
+        .header{
+            width: 100%;
+            height: 80px;
+            background-color: black;
+            color: whitesmoke;
+            display: flex;
+        }
+        .logo{
+            width: 30%;     
+            height: 80px;
+        }
+        .logo h2{
+            color: orange;
+        }
+        .menu ul{
+            list-style: none;
+        }
+        .menu ul li{
+            float: left;
+            margin: 15px;
+        }
+        .btn button{
+            background-color: orange;
+            color:whitesmoke;
+        }
+        .contant{
+            width: 100%; 
+            display: flex; 
+            background-color: beige;
+            height:fit-content; 
+        }
+        .d11{
+            height:fit-content;
+            width: 30%;
+        }
+        .d12{
+            height: fit-content;
+            width: 40%;
+        }
+        .d13{
+            height: fit-content;
+            width: 30%;
+        }
+        .fahil{
+          height: 100px;
+          display: flex;
+        }
+        .fahil .image-box{
+            height: 100px;
+            width: 100%; 
+            margin: 10px;
+        }
+        .Riyan{
+            width: 100%;
+            height:auto;
+            display:flex;
+         }
+         .img1{
+            width:33.33%;
+            height:auto;
+            margin: 5%;
+            margin-left:35px;
+            margin-top: 270px;
+         }
+        .img2{
+            width:33.33%;
+            height:auto;
+            margin:5%;
+            margin-left:35px;
+             margin-top: 270px;
+         }
+        .img3{
+            width:33.33%;
+            height:auto;
+            margin:5%;
+            margin-left:35px; 
+            margin-top: 270px;
+         } 
+        @media screen and (max-width:576px)
+        {
+            .header{
+                display: block;
+                width: 100%;
+                height: fit-content;
+            }
+            .logo{
+                width: 100%;
+            }
+            .menu{
+                width: 100%;
+            }
+            .btn{
+                width: 100%;
+            }
+            .contant
+            {
+                display: block;
+                height: fit-content;
+                text-align: justify;
+            }
+            .contant div{
+                width: 100%;
+            }
+            .fahil{
+                display: block;
+                height: fit-content;
+            }
+            .fahil div{
+                width: 100%;
+                margin-left: 10px;
+            }
+            .Riyan{
+                display: block;
+                height: fit-content;
+            }
+            .Riyan div{
+                width:100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- <div class="main"> -->
+        <div class="header">
+            <div class="logo">
+                <h2>amazon.in</h2>
+            </div>
+            <div class="menu">
+                <ul>
+                    <li>Account</li>
+                    <li>My Cart</li>
+                    <li>Contact us</li>
+                </ul>
+            </div>
+            <div class="btn">
+                <input type="text" placeholder="search amazon.in">
+                <button>Search</button>
+            </div>
+        </div>
+        <div class="contant">
+            <div class="d11">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Id unde amet nulla, porro aperiam facilis harum maiores in eveniet! Aperiam odio nulla praesentium porro dignissimos, laboriosam debitis quod amet iure!</p>
+            </div>
+            <div class="d12">
+                <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Cum sit, aspernatur velit id labore, harum quo iste totam accusamus illum ut quisquam, repudiandae aut! Vitae voluptatum tempora iusto aliquam vero.</p>
+            </div>
+            <div class="d13">
+                <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dicta enim adipisci sed consequuntur maxime pariatur, vel, nisi ex beatae eveniet velit amet. Perspiciatis consequuntur commodi nesciunt. Illo sint ducimus explicabo.</p>
+            </div>
+        </div>
+          <!-- <div class="fahil">
+            <div class="image-box">
+                <img src="image/p2.jpg" alt="image">
+            </div>
+            <div class="image-box">
+                <img src="image/p2.jpg" alt="image">
+            </div>
+            <div class="image-box">
+                <img src="image/p2.jpg" alt="image">
+            </div>
+        </div> -->
+
+        <div class="fahil">
+            <div class="image-box">
+                <img src="image/p2.jpg" alt="image" width="100%">
+            </div>
+            <div class="image-box">
+                <img src="image/p2.jpg" alt="image" width="100%">
+            </div>
+            <div class="image-box">
+                <img src="image/p2.jpg" alt="image" width="100%">
+            </div>
+        </div>
+         <div class="Riyan">
+                <div class="img1">
+                     <img src="image/box1_image.jpg" alt="">
+                     <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Fuga voluptate facere odio, accusantium dolores laborum fugit magnam laboriosam maxime, soluta explicabo impedit, minus porro blanditiis?</p>
+                </div>
+                <div class="img2">
+                     <img src="image/box1_image.jpg" alt="">
+                     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Id quia assumenda sequi. Labore reprehenderit dignissimos iusto! Deserunt ipsum consectetur blanditiis consequatur, dignissimos perferendis perspiciatis ratione similique cumque a repellendus atque.</p>
+                </div>
+                <div class="img3">
+                     <img src="image/box1_image.jpg" alt="">
+                     <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Enim magnam blanditiis officiis ipsum officia ducimus modi vitae deleniti natus fugiat veniam architecto voluptas est, eum dolorem et quis nisi esse?</p>
+                </div>
+         </div>           
+</body>
+</html>
